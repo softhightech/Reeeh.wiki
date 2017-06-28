@@ -15,7 +15,7 @@ In this example i just created a div start the result is : `<div id="div_id" cla
 <h3>Input type Text</h3>
 
 <code>
-array('TEXT','name','size','class', 'id', 'tab index','disabled or not if not let it empty', 'value', 'style')
+array('TEXT','name','size','class', 'id', 'tab index','disabled or not if not let it empty','style', 'value' )
 </code>
 
 <h3>Input type Password</h3>
