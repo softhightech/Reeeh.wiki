@@ -50,7 +50,7 @@ array('FILE','name','class','id')
 
 <h3>Textarea</h3>
 <code>
-array('FILE','name','cols','class','id','tab index','true if disabled')
+array('TEXTAREA','name','cols','class','id','tab index','true if disabled')
 </code>
 
 <h3>Button to add simple button</h3>
