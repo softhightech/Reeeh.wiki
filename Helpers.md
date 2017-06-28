@@ -43,10 +43,32 @@ array('LABEL','name','class','id', 'FORCED if required')
 array('SPAN','name','class','id', 'FORCED if required')
 </code>
 
-<h3>Span</h3>
+<h3>File</h3>
 <code>
-array('SPAN','name','class','id', 'FORCED if required')
+array('FILE','name','class','id')
 </code>
+
+<h3>Textarea</h3>
+<code>
+array('FILE','name','cols','class','id','tab index','true if disabled')
+</code>
+
+<h3>Button to add simple button</h3>
+<code>
+array('BUTTON','value','name','class','id','tab index')
+</code>
+
+<h3>Button to add action button</h3>
+<code>
+array('CBUTTON','value','name','class','id','javascript code and the action will be on click')
+</code>
+
+<h3>Checkbox</h3>
+<code>
+array('CHECKBOX','name','class','id','checked if checked')
+</code>
+
+
 
 
 
