@@ -1,14 +1,54 @@
 <h3>How to use helpers and create add forms or any other forms?</h3>
-<p>if you want to draw an HTML forms, that's not big deal, you just need to instantiate class FORMS then you create a simple arry with what kind of fields you need, then you call the methode "Draw" to draw your form and that's all!</p>
+<p>If you want to draw an HTML forms, that's not big deal, you just need to instantiate class FORMS then you create a simple arry with what kind of fields you need, then you call the methode "Draw" to draw your form and that's all!</p>
 <code>
 $forme_or_page_name = new FORMS();
 
         $forme1 = array(
-               array('DIVSTART','div_id','div_class')            
+               array('DIVSTART','div_id','div_class')
         );
 $forme_or_page_name->Draw($form1);
 </code>
-in this example i just created a div start the result is : `<div id="div_id" class="div_class">`
+In this example i just created a div start the result is : `<div id="div_id" class="div_class">`
+
+<h2>More helpers : </h2>
+
+<h3>Input type Text</h3>
+
+<code>
+array('TEXT','name','size','class', 'id', 'tab index','disabled or not if not let it empty', 'value', 'style')
+</code>
+
+<h3>Input type Password</h3>
+<code>
+array('PASSWORD','name','size','class', 'id', 'tab index')
+</code>
+
+<h3>Input type Hidden</h3>
+<code>
+array('HIDDEN','name','size','class', 'id', 'value')
+</code>
+
+<h3>Title</h3>
+<code>
+array('TITLE','class','id','style', 'content')
+</code>
+
+<h3>Label</h3>
+<code>
+array('LABEL','name','class','id', 'FORCED if required')
+</code>
+
+<h3>Span</h3>
+<code>
+array('SPAN','name','class','id', 'FORCED if required')
+</code>
+
+<h3>Span</h3>
+<code>
+array('SPAN','name','class','id', 'FORCED if required')
+</code>
+
+
 
 
 
