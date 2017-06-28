@@ -8,7 +8,7 @@ $forme_or_page_name = new FORMS();
         );
 $forme_or_page_name->Draw($form1);
 </code>
-in this example i just created a div start the result is : <xmp><div id="div_id" class="div_class"></xmp>
+in this example i just created a div start the result is : `<div id="div_id" class="div_class">`
 
 
 
