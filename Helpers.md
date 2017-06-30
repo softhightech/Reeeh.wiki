@@ -65,12 +65,18 @@ array('CBUTTON','value','name','class','id','javascript code and the action will
 
 <h3>Checkbox</h3>
 <code>
-array('CHECKBOX','name','class','id','checked if checked')
+array('CHECKBOX','name','class','id','value','checked if checked')
 </code>
 
+<h3>Radio box</h3>
+<code>
+array('RADIO','name','class','id','value','id','label value','label id','label class')
+</code>
 
-
-
+<h3>Select box</h3>
+<code>
+array('COMBO','name','class','id','table name','id','field name')
+</code>
 
 
 
