@@ -31,3 +31,4 @@ $DATATABLE = $Tables->GET($Args);
 
 ?>
 
+In the sql result is = "SELECT users.id as id,email as email,first_name as first_name ,last_name as last_name FROM users" 
