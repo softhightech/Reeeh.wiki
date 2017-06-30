@@ -2,6 +2,8 @@ If you want to manage table it's very simple here is an example :
 
 
 <code>
+
+
 <?php
 $Args = array(
 	'Select' => array('id'=>'users.id','email'=>'email','first_name'=>'first_name','last_name'=>'last_name'),
