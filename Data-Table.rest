@@ -26,6 +26,7 @@ $Args = array(
 	);
 
 $Tables = new Tables();
+
 $DATATABLE = $Tables->GET($Args);
 
 ?>
