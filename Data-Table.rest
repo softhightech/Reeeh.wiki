@@ -17,17 +17,10 @@ $Args = array(
 	'THead' => array('ID', 'Email', 'First name', 'Last name' , 'Operations'),
 
 	'Files' => array(),
-
 				),
-
 	'UPLOADFIELDS' => array()
-
 	);
-
-
 $Tables = new Tables();
-
-
 $DATATABLE = $Tables->GET($Args);
 
 ?>
