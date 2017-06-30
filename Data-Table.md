@@ -1,5 +1,6 @@
 If you want to manage table it's very simple here is an example : 
 
+
 <code>
 <?php
 $Args = array(
@@ -20,3 +21,4 @@ $Tables = new Tables();
 $DATATABLE = $Tables->GET($Args);
 ?>
 </code>
+
