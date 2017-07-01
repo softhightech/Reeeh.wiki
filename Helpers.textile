@@ -8,7 +8,7 @@ $my_helper = new FORMS();
         );
 $my_helper->Draw($form1);
 </code>
-In this example i just created a div start the result is : `<div id="div_id" class="div_class">`
+In this example i just created a div start the result is : {<div id="div_id" class="div_class">}
 
 <h2>More helpers : </h2>
 
