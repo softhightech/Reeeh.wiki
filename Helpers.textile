@@ -22,6 +22,15 @@ Result :
 
 &lt;div id="div_id" class="div_class"&gt;
 
+<h3>Add a div start</h3>
+
+<code>
+array('DIVEND')
+</code>
+
+Result : 
+
+&lt;div&gt;
 
 
 <h3>Input type Text</h3>
