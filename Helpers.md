@@ -17,10 +17,12 @@ In this example i just created a div start the result is : `<div id="div_id" cla
 <code>
 array('DIVSTART','div_id','div_class')
 </code>
+
 Result : 
-<code>
+
+
 <div id="div_id" class="div_class">
-</code>
+
 
 
 <h3>Input type Text</h3>
