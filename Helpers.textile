@@ -12,7 +12,7 @@ In this example i just created a div start the result is : &lt;div id="div_id" c
 
 <h2>More helpers : </h2>
 
-<h3>Add a div start</h3>
+<h3>Add an open div tag</h3>
 
 <code>
 array('DIVSTART','div_id','div_class')
@@ -22,7 +22,7 @@ Result :
 
 &lt;div id="div_id" class="div_class"&gt;
 
-<h3>Add a div start</h3>
+<h3>Add a close div tag</h3>
 
 <code>
 array('DIVEND')
@@ -30,7 +30,7 @@ array('DIVEND')
 
 Result : 
 
-&lt;div&gt;
+&lt;/div&gt;
 
 
 <h3>Input type Text</h3>
