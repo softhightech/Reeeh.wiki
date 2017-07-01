@@ -70,7 +70,7 @@ array('CHECKBOX','name','class','id','value','checked if checked')
 
 <h3>Radio box</h3>
 <code>
-array('RADIO','name','class','id','value','id','label value','label id','label class')
+array('RADIO','name','class','id','value','checked if checked','label value','label id','label class')
 </code>
 
 <h3>Select box</h3>
