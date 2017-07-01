@@ -8,7 +8,7 @@ $my_helper = new FORMS();
         );
 $my_helper->Draw($form1);
 </code>
-In this example i just created a div start the result is : *<div id="div_id" class="div_class">*
+In this example i just created a div start the result is : &lt;div id="div_id" class="div_class"&gt;
 
 <h2>More helpers : </h2>
 
@@ -20,8 +20,7 @@ array('DIVSTART','div_id','div_class')
 
 Result : 
 
-
-&gt;div id="div_id" class="div_class">
+&lt;div id="div_id" class="div_class"&gt;
 
 
 
