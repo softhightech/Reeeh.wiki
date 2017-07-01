@@ -12,6 +12,17 @@ In this example i just created a div start the result is : `<div id="div_id" cla
 
 <h2>More helpers : </h2>
 
+<h3>Add a div start</h3>
+
+<code>
+array('DIVSTART','div_id','div_class')
+</code>
+Result : 
+<code>
+<div id="div_id" class="div_class">
+</code>
+
+
 <h3>Input type Text</h3>
 
 <code>
